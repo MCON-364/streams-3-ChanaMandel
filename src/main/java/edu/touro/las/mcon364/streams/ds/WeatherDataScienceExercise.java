@@ -9,7 +9,7 @@ import java.util.stream.*;
 
 public class WeatherDataScienceExercise {
 
-    record WeatherRecord(
+    public record WeatherRecord(
             String stationId,
             String city,
             String date,
@@ -124,7 +124,7 @@ public class WeatherDataScienceExercise {
         // Put your code below these comments or refactor into helper methods.
     }
 
-    static Optional<WeatherRecord> parseRow(String row) {
+    public static Optional<WeatherRecord> parseRow(String row) {
         // TODO:
         // 1. Split the row by commas
         // 2. Reject malformed rows
@@ -152,7 +152,7 @@ public class WeatherDataScienceExercise {
         }
     }
 
-    static boolean isValid(WeatherRecord r) {
+    public static boolean isValid(WeatherRecord r) {
         // TODO:
         // Keep only rows where:
         // - temperature is between -60 and 60
